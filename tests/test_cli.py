@@ -299,17 +299,17 @@ def test_main_parse_err(capsys: pytest.CaptureFixture[str]) -> None:
         in capsys.readouterr().err
 
 def test_inspect_count_default(capsys: pytest.CaptureFixture[str]) -> None:
-    assert cli.main(['-l', 'warning', 'inspect', '-i', str(TESTS_DATA_DIR / 'data.db'), 'count']) == 0
+    assert cli.main(['-v', 'warning', 'inspect', '-i', str(TESTS_DATA_DIR / 'data.db'), 'count']) == 0
     assert capsys.readouterr().out == (TESTS_DATA_DIR / 'data-count.txt').read_text('utf-8')
 
 def test_inspect_count_csv(capsys: pytest.CaptureFixture[str]) -> None:
-    assert cli.main(['-l', 'warning', 'inspect', '-i', str(TESTS_DATA_DIR / 'data.db'), '-f', 'csv', 'count']) == 0
+    assert cli.main(['-v', 'warning', 'inspect', '-i', str(TESTS_DATA_DIR / 'data.db'), '-f', 'csv', 'count']) == 0
     assert capsys.readouterr().out == (TESTS_DATA_DIR / 'data-count.csv').read_text('utf-8')
 
 def test_inspect_count_json(capsys: pytest.CaptureFixture[str]) -> None:
-    assert cli.main(['-l', 'warning', 'inspect', '-i', str(TESTS_DATA_DIR / 'data.db'), '-f', 'json', 'count']) == 0
+    assert cli.main(['-v', 'warning', 'inspect', '-i', str(TESTS_DATA_DIR / 'data.db'), '-f', 'json', 'count']) == 0
     assert capsys.readouterr().out == (TESTS_DATA_DIR / 'data-count.json').read_text('utf-8')
 
 def test_inspect_count_table(capsys: pytest.CaptureFixture[str]) -> None:
-    assert cli.main(['-l', 'warning', 'inspect', '-i', str(TESTS_DATA_DIR / 'data.db'), '-f', 'table', 'count']) == 0
+    assert cli.main(['-v', 'warning', 'inspect', '-i', str(TESTS_DATA_DIR / 'data.db'), '-f', 'table', 'count']) == 0
     assert capsys.readouterr().out == (TESTS_DATA_DIR / 'data-count.txt').read_text('utf-8')
