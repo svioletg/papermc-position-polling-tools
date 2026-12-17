@@ -7,9 +7,8 @@ from dataclasses import dataclass
 from itertools import pairwise
 from math import ceil, floor
 from pathlib import Path
-from typing import Literal, cast
+from typing import cast
 
-import numpy as np
 from geometry import Coord2, Grid2, Rect
 from geometry.util import snap_num
 from loguru import logger
@@ -34,7 +33,6 @@ from positionpolling.util import (
     time_this,
 )
 
-type FrameArray = np.ndarray[tuple[int, int, Literal[4]], np.dtype[np.uint8]]
 
 @dataclass
 class RegionHueAlpha:
