@@ -36,6 +36,7 @@ class BarChars:
 
 BAR_CHARS_DEFAULT = BarChars()
 BAR_CHARS_BIGBLOCK = BarChars(edge_l=None, edge_r=None, filled='█', tip='▒', empty='░')
+BAR_CHARS_DOCKER_STYLE = BarChars(edge_l='[', edge_r=']', empty=' ', tip='>', filled='=')
 
 class CustomProgressBar(ProgressBar):
     """A progress bar which can be customized by changing its :data:`bar_chars` value."""
