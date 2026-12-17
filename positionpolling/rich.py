@@ -16,9 +16,12 @@ class BarChars:
     """Characters to use in custom progress bars."""
 
     edge_l: str | None = '['
+    """Placed at the left edge of the bar if truthy, otherwise uses ``empty`` or ``filled``."""
     edge_r: str | None = ']'
+    """Placed at the right edge of the bar if truthy, otherwise uses ``empty`` or ``filled``."""
     empty: str = '.'
     tip: str | None = '>'
+    """Placed after the end of the filled bar if truthy, otherwise uses ``empty``."""
     filled: str = '='
 
     def __post_init__(self) -> None:  # noqa: D105
