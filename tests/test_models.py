@@ -202,7 +202,6 @@ def test_RenderOpt_json() -> None:
         'progress_log_interval': 0.25,
         'scale': 0.5,
         'world_crop': (-100, -100, 100, 100),
-        'v_fix': False,
         'v_fps': 30,
         'v_time_factor': 0.1,
     }
@@ -235,7 +234,6 @@ Render options:
     progress_log_interval = 0.1
     scale = 1.0
     world_crop = None
-    v_fix = True
     v_fps = 60
     v_time_factor = 0.25
 """.strip()
@@ -250,7 +248,6 @@ Render options:
     progress_log_interval* = 0.25
     scale* = 0.5
     world_crop* = (-100.0, -100.0, 100.0, 100.0)
-    v_fix = True
     v_fps = 60
     v_time_factor = 0.25
 """.strip()
@@ -265,7 +262,6 @@ Render options:
     progress_log_interval = 0.25
     scale = 0.5
     world_crop = (-100.0, -100.0, 100.0, 100.0)
-    v_fix = True
     v_fps = 60
     v_time_factor = 0.25
 """.strip()
